@@ -1,0 +1,12 @@
+.ta-layout {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.empty-state { text-align: center; padding: 60px 20px; }
+
+@media (max-width: 1000px) {
+  .ta-layout { grid-template-columns: 1fr; }
+}

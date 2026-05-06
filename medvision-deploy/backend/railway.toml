@@ -1,0 +1,19 @@
+# MedVision AI Pro 2.0 — Railway Deployment Config
+# railway.toml (place in backend/ for API service)
+
+[build]
+builder = "NIXPACKS"
+buildCommand = "pip install -r requirements.txt"
+
+[deploy]
+startCommand = "python server.py"
+healthcheckPath = "/api/health"
+healthcheckTimeout = 30
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 3
+
+[environments.production.variables]
+APP_ENV = "production"
+AI_PROVIDER = "openai"
+AI_MODEL = "gpt-4o"
+# Set OPENAI_API_KEY, SECRET_KEY, DATABASE_URL via Railway dashboard

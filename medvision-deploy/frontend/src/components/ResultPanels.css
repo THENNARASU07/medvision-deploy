@@ -1,0 +1,91 @@
+/* Score Header */
+.score-header-top { display: flex; align-items: flex-start; gap: 20px; flex-wrap: wrap; }
+.score-circle {
+  position: relative; width: 90px; height: 90px; flex-shrink: 0;
+}
+.score-circle svg { width: 90px; height: 90px; transform: rotate(-90deg); }
+.score-track { fill: none; stroke: var(--mv-surface2); stroke-width: 7; }
+.score-fill  {
+  fill: none; stroke-width: 7;
+  stroke-dasharray: 213.6;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.8s ease;
+}
+.score-num {
+  position: absolute; top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 20px; font-weight: 700;
+}
+.score-meta { flex: 1; min-width: 220px; }
+.compliance-bars { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
+.comp-bar-row { display: flex; align-items: center; gap: 8px; }
+.comp-bar-label { font-size: 11px; color: var(--mv-text-dim); width: 90px; }
+.comp-bar-val   { font-size: 11px; color: var(--mv-text-dim); width: 24px; text-align: right; }
+
+.conf-panel { min-width: 120px; }
+.conf-meter { height: 8px; background: var(--mv-surface2); border-radius: 4px; overflow: hidden; margin-bottom: 4px; }
+.conf-fill  { height: 100%; border-radius: 4px; transition: width 0.6s ease; }
+.conf-val   { font-size: 20px; font-weight: 700; text-align: center; }
+
+.risk-level-row { display: flex; align-items: center; gap: 8px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--mv-border); }
+
+/* Triage chips */
+.triage-chip { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 20px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+.triage-immediate { background: rgba(239,68,68,0.2);  color: #F87171; border: 1px solid rgba(239,68,68,0.4); }
+.triage-urgent    { background: rgba(245,158,11,0.2); color: #FCD34D; border: 1px solid rgba(245,158,11,0.4); }
+.triage-priority  { background: rgba(59,130,246,0.2); color: #93C5FD; border: 1px solid rgba(59,130,246,0.4); }
+.triage-routine   { background: rgba(16,185,129,0.2); color: #6EE7B7; border: 1px solid rgba(16,185,129,0.4); }
+
+/* Risk gauge */
+.risk-gauge-wrap { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+.risk-gauge { flex: 1; height: 10px; background: var(--mv-surface2); border-radius: 5px; overflow: hidden; }
+.risk-gauge-fill { height: 100%; border-radius: 5px; transition: width 0.8s ease; }
+.risk-pct { font-size: 22px; font-weight: 700; min-width: 56px; text-align: right; }
+
+/* Issue cards */
+.issue-list { display: flex; flex-direction: column; gap: 10px; }
+.issue-card { padding: 12px 14px; border-radius: var(--radius-sm); border: 1px solid; }
+.sv-high { background: rgba(239,68,68,0.06);  border-color: rgba(239,68,68,0.2); }
+.sv-mod  { background: rgba(245,158,11,0.06); border-color: rgba(245,158,11,0.2); }
+.sv-doc  { background: rgba(59,130,246,0.06); border-color: rgba(59,130,246,0.2); }
+.issue-header { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; flex-wrap: wrap; }
+.issue-title  { font-size: 13px; font-weight: 500; }
+.issue-explanation { font-size: 12px; color: var(--mv-text-dim); }
+
+/* Auto-fix */
+.auto-fix {
+  margin-top: 8px; padding: 8px 10px;
+  background: rgba(16,185,129,0.06); border: 1px solid rgba(16,185,129,0.2);
+  border-radius: var(--radius-sm); cursor: pointer;
+  font-family: var(--font-mono); font-size: 12px; color: #6EE7B7;
+  transition: background 0.15s;
+}
+.auto-fix:hover { background: rgba(16,185,129,0.12); }
+.auto-fix-label { display: block; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #34D399; margin-bottom: 3px; }
+.auto-fix-copied { font-size: 10px; color: #34D399; font-weight: 600; margin-left: 8px; }
+
+/* Impression */
+.impression-box {
+  padding: 14px; background: rgba(124,58,237,0.06); border: 1px solid rgba(124,58,237,0.2);
+  border-radius: var(--radius-sm); font-size: 13px; line-height: 1.7;
+  font-style: italic; color: var(--mv-text);
+}
+
+/* TNM */
+.tnm-badge {
+  display: inline-block; padding: 6px 14px;
+  background: rgba(26,188,176,0.1); border: 1px solid rgba(26,188,176,0.3);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono); font-size: 15px; font-weight: 600;
+  color: #5EEAD4; margin-bottom: 4px;
+}
+
+/* Findings chips */
+.findings-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.finding-chip {
+  padding: 3px 10px; border-radius: 20px;
+  background: rgba(124,58,237,0.1); border: 1px solid rgba(124,58,237,0.25);
+  color: #C4B5FD; font-size: 11px;
+}
+
+.ml-8 { margin-left: 8px; }
